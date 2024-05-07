@@ -1,6 +1,6 @@
-Welcome to the OpenStore wiki!
+Welcome to the Overt wiki!
 
 ## Useful links
 
-- Landing page: https://getopenstore.app/
-- Discuss: https://github.com/GetOpenStore/OpenStore/discussions
+- Landing page: https://getovert.app/
+- Discuss: https://github.com/GetOvert/Overt/discussions
